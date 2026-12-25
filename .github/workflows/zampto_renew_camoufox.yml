@@ -49,7 +49,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           pip install --upgrade pip
-          pip install 'camoufox[geoip]>=0.5.10' requests opencv-python-headless numpy
+          pip install 'camoufox[geoip]>=0.5.10' requests opencv-python-headless numpy nonecap
           sudo $(which playwright) install-deps firefox || true
           for i in 1 2 3; do
             python -m camoufox fetch || true
